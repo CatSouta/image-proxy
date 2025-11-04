@@ -1,0 +1,9 @@
+# IDE
+.idea/
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Config files
+config.yaml
